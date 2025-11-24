@@ -1,5 +1,5 @@
 {
-  "name": "gitee-mcp-server",
+  "name": "@iflow-mcp/gitee-mcp-server",
   "version": "0.1.1",
   "description": "MCP Server for using the Gitee API",
   "license": "MIT",
